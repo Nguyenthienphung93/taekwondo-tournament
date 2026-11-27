@@ -835,6 +835,7 @@ INDEX_HTML = r"""
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{{ event_name }}</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;family=Lora:ital,wght@0,400;0,700;1,400;1,700&amp;family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&amp;family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;family=Montserrat:ital,wght@0,400;0,700;1,400;1,700&amp;family=Dancing+Script:wght@400;700&amp;family=Great+Vibes&amp;family=Lobster&amp;display=swap">
   <style>
 
 *{box-sizing:border-box}
@@ -1773,7 +1774,7 @@ tr:hover td{background:#102b46}
 .sidebar-toggle-btn{
     position:fixed;
     left:285px;
-    top:150px;
+    top:170px;
     z-index:9999;
     width:35px;
     height:35px;
@@ -3006,6 +3007,42 @@ body.timeline-screen-open .layout.timeline-active > .content{
   }
 }
 
+
+
+.md-medals{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center}.md-medal-pill{display:inline-block;border-radius:999px;padding:5px 15px;font-weight:900;line-height:1.2;border:1px solid currentColor;box-shadow:0 3px 6px #0007,inset 0 1px 2px #ffffff45;text-shadow:0 1px 2px #0008;white-space:nowrap}.md-medal-gold{color:#ffe071;background:linear-gradient(#78591c,#392909)}.md-medal-silver{color:#e3edf8;background:linear-gradient(#65778b,#293b50)}.md-medal-bronze{color:#ffba85;background:linear-gradient(#824b30,#45291c)}
+#certDialog{box-sizing:border-box;width:min(1100px,96vw);height:min(820px,94dvh);max-height:94dvh;margin:auto;padding:16px;background:#0c2033;color:#fff;border:1px solid #47759b;border-radius:15px;box-shadow:0 22px 70px #0009;overflow:hidden}#certDialog[open]{display:flex;flex-direction:column}#certDialog::backdrop{background:#000b}.cert-head{display:flex;align-items:center;gap:12px;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid #315574;flex:none}.cert-head h2{margin:0;color:#ffd34d;font-size:20px}.cert-actions{display:flex;gap:8px}.cert-actions button{display:grid;place-items:center;width:44px;height:44px;border-radius:9px;border:1px solid #48769b;background:#164d82;color:white;cursor:pointer}.cert-actions button:hover{filter:brightness(1.25)}.cert-actions button:disabled{opacity:.35;cursor:wait}.cert-actions .cert-close{background:#4d2b3b;color:#ff9ca9;border-color:#a65b68}.cert-actions svg{width:23px;height:23px}.cert-body{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:auto;padding:12px 0}.cert-body img{display:block;max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 5px 25px #0007}.cert-loading{text-align:center;color:#cce5fc;line-height:1.6}.cert-spinner{width:48px;height:48px;border:4px solid #274660;border-top-color:#ffd34d;border-radius:50%;margin:0 auto 15px;animation:certspin .85s linear infinite}@keyframes certspin{to{transform:rotate(360deg)}}.cert-status{font-size:12px;color:#a9c4da;margin-top:4px}.cert-error{color:#ff9ca9;text-align:center;padding:20px}@media(max-width:600px){ .cert-head h2{font-size:16px}.cert-actions button{width:36px;height:36px}#certDialog{padding:9px;height:90dvh}}
+#medalDetail{background:#0c2033;color:#fff;border:1px solid #47759b;border-radius:14px;width:min(850px,94vw);max-height:88vh;padding:18px;box-sizing:border-box;overflow:auto}#medalDetail::backdrop{background:#000b}#medalDetail h2,#medalDetail h3{color:#ffd34d}#medalDetail button{cursor:pointer} .md-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.md-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;text-align:center;align-items:center}.md-card{border:1px solid #315574;border-radius:9px;padding:12px;margin:9px 0;background:#102b43}.md-card summary{cursor:pointer;display:flex;justify-content:space-between;gap:12px}.md-person{display:flex;justify-content:space-between;align-items:center;padding:8px;border-top:1px solid #315574;gap:8px}.md-podium{display:flex;align-items:flex-end;justify-content:center;gap:4px;margin:25px 0}.md-place{flex:1;text-align:center;min-width:0;overflow-wrap:anywhere}.md-step{display:grid;place-items:center;font-size:30px;font-weight:bold;color:#172331;border-radius:5px 5px 0 0}.md-link{cursor:pointer!important}.md-link:hover{box-shadow:inset 0 0 0 2px #ffd34d}.md-flag{width:100px;max-width:100%;height:auto}.md-place .md-flag{width:52px}.md-print{opacity:1;background:#ffd34d;color:#06111f;border:0;border-radius:6px;padding:6px 12px;font-weight:bold}.md-print:disabled{opacity:.45;cursor:not-allowed} @media(max-width:500px){.md-grid{gap:4px;font-size:12px}.md-card summary{font-size:12px}}
+
+#medalDetail{width:min(1100px,94vw);height:min(760px,88dvh);max-height:88dvh;padding:20px;overflow:hidden;margin:auto}
+#medalDetail[open]{display:flex;flex-direction:column}
+#medalDetail .md-head{flex:none;margin-bottom:12px}
+#medalDetail .md-head h2{margin:0;font-size:24px}
+#medalDetail .md-close{border:1px solid #a65b68;background:#4d2b3b;color:#ff9ca9;border-radius:10px;width:40px;height:40px;font-size:29px;line-height:1;display:grid;place-items:center;flex:none}
+#medalDetail .md-close:hover{background:#ff9ca9;color:#46202b}
+#mdContent{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+#mdContent>.md-card,#mdContent>h3,#mdContent>.md-podium{flex:none}
+#mdContent>h3{margin:12px 0 8px}
+.md-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-right:5px;scrollbar-width:thin;scrollbar-color:#456986 transparent}
+.md-scroll>.md-card:first-child{margin-top:0}
+.md-grid h2{margin:8px 0}.md-grid{padding:18px}
+.md-podium{margin:12px 0;gap:5px}.md-step{font-size:clamp(34px,6vw,76px);line-height:1;text-shadow:0 3px 5px #0004}.md-place .md-flag{width:68px}.md-place>div:first-of-type{font-weight:900;margin:5px 0}
+@media(max-height:650px){ #medalDetail{padding:12px}.md-grid{padding:8px}.md-podium{margin:5px 0}.md-step{height:calc(var(--md-step-height)*.65)!important}.md-place .md-flag{max-height:28px;object-fit:contain}}
+@media(max-width:500px){ #medalDetail{padding:10px;width:96vw}.md-grid{padding:8px}.md-grid .md-flag{max-width:70px}.md-grid h2{font-size:18px}.md-head h2{font-size:19px!important}.md-step{font-size:36px}.md-place .md-flag{width:42px}}
+
+.md-noc-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:18px 10px;align-items:stretch}
+.md-noc-summary>div{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 10px}
+.md-noc-summary>div+div{border-left:1px solid #315574}
+.md-noc-label{font-size:16px;color:#dceaff;letter-spacing:.3px}
+.md-rank-number{font-size:clamp(34px,4vw,60px);line-height:1.05;font-weight:900;color:#ffd34d;text-shadow:0 3px 0 #79591b,0 5px 9px #0007;margin:8px 0 12px}
+.md-noc-medals{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;font-weight:800;font-size:17px}
+.md-noc-identity .md-flag{width:150px;max-width:90%;max-height:88px;object-fit:contain;filter:drop-shadow(0 3px 5px #0005)}
+.md-noc-identity h2{font-size:28px;margin:8px 0 3px;line-height:1.05}
+.md-noc-country{font-size:15px;font-weight:700;overflow-wrap:anywhere}
+.md-noc-delegation{font-size:14px;line-height:1.35}
+.md-delegation-total{font-size:18px;font-weight:900;margin:4px 0}
+@media(max-width:500px){.md-noc-summary{padding:8px 2px}.md-noc-summary>div{padding:3px 4px}.md-noc-label{font-size:12px}.md-noc-identity .md-flag{width:100px;max-width:90%;max-height:60px}.md-noc-identity h2{font-size:20px}.md-noc-country,.md-noc-delegation{font-size:11px}.md-delegation-total{font-size:14px}.md-noc-medals{font-size:12px;gap:4px}.md-rank-number{font-size:36px;margin:5px 0 8px}}
+@media(max-height:650px){.md-noc-summary{padding:5px}.md-noc-identity .md-flag{max-height:52px}.md-rank-number{font-size:36px;margin:4px 0}.md-noc-delegation{line-height:1.1}}
+
 </style>
 </head>
 <body>
@@ -3044,16 +3081,16 @@ body.timeline-screen-open .layout.timeline-active > .content{
   <aside class="sidebar">
 
       <div class="quickMenu">
-          <div class="quickMenuTitle">REGISTRATION FORM</div>
+          <div class="quickMenuTitle">ATTENDANCE LIST</div>
           <button class="quickMenuBtn" type="button" onclick='window.location.href={{ registration_url|tojson }}'>▸ Registration Form</button>
-      </div>
-
-      <div class="quickMenu">
-          <div class="quickMenuTitle">LIST & RANKING</div>
 
           <button id="btnOpenInfoList" class="quickMenuBtn">
               ▸ List
           </button>
+      </div>
+
+      <div class="quickMenu">
+          <div class="quickMenuTitle">RANKING</div>
 
           <button id="btnOpenMedalStandings" class="quickMenuBtn">
               ▸ Medal Standings
@@ -3868,7 +3905,9 @@ function placeLabel(place){
     return "";
 }
 
+let participationPublished=false;
 async function loadInformationList(){
+    participationPublished=false;
     const table = document.getElementById("infoListTable");
     if(table){
         table.innerHTML = `<tr><td class="empty">Đang tải Information List...</td></tr>`;
@@ -3896,6 +3935,7 @@ async function loadInformationList(){
         return;
     }
 
+    try{const r=await sigmaFetch("/api/certificate-preview?kind=participation&status=1",{cache:"no-store"});participationPublished=r.ok&&(await r.json()).published===true;}catch(e){participationPublished=false;}
     buildInformationFilters();
     renderInformationList();
     // Weight options are rebuilt directly from the downloaded Event_* records.
@@ -4180,7 +4220,9 @@ function renderInformationList(){
     const hiddenColumns = [
         'Gen. Weigh-in 1',
         'Gen. Weigh-in 2',
-        'Random Weigh-in'
+        'Random Weigh-in',
+        'event_code',
+        'Kyeorugi Weigh-in Meta'
     ];
 
     const additional = [...new Set(rows.flatMap(r=>Object.keys(r||{})))].filter(c =>
@@ -4192,12 +4234,14 @@ function renderInformationList(){
     cols.push(...additional);
 
     table.innerHTML =
-        `<thead><tr>${cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead>` +
-        `<tbody>${rows.map(r => `
+        `<thead><tr>${cols.map(c => `<th>${esc(c)}</th>`).join("")}${participationPublished?'<th>Certificate</th>':''}</tr></thead>` +
+        `<tbody>${rows.map((r,i) => `
             <tr>
                 ${cols.map(c => `<td>${esc(r[c] ?? "")}</td>`).join("")}
+                ${participationPublished?`<td><button class="btn-result" data-part-index="${i}" title="Certificate of Participation" aria-label="Certificate of Participation">🖨</button></td>`:""}
             </tr>
         `).join("")}</tbody>`;
+    table.querySelectorAll("[data-part-index]").forEach(b=>b.onclick=()=>{const r=rows[Number(b.dataset.partIndex)];mdPrintCertificate(r,{title:String(r.Position||"Participant")},String(r.NOC||""),true);});
 }
 
 async function loadRankingSummary(){
@@ -4661,7 +4705,9 @@ async function loadMedalStandings(){
             key:'Kyeorugi - ' + card.title,
             title:'Kyeorugi - ' + card.title,
             type:'Kyeorugi',
+            is_team:card.is_team,
             medals:card.medals || [],
+            roster:card.roster || [], roster_available:card.roster_available,
             count:card.matches || 0,
             competitor_count:card.matches || 0,
             hasResult:(card.completed || 0)>0
@@ -5166,7 +5212,7 @@ function buildGroupedMedalStandingHeader(divisions){
 
     divisions.forEach(d => {
         thirdRow.push(`
-            <th class="medal-standing-head-age">
+            <th class="medal-standing-head-age md-link" tabindex="0" data-md-division="${esc(d.key)}">
                 ${esc(d.genderAgeLabel)}
             </th>
         `);
@@ -5282,7 +5328,7 @@ function renderMedalStandings(){
         <tbody>
             ${rows.map(r => `
                 <tr>
-                    <td class="medal-standing-unit-cell">
+                    <td class="medal-standing-unit-cell md-link" tabindex="0" data-md-noc="${esc(r.noc_key)}">
                         <span class="medal-unit-main">${esc(r.noc)}</span>
 
                         <span class="medal-unit-sub">
@@ -5323,6 +5369,102 @@ function renderMedalStandings(){
     setTimeout(setupDragScroll, 50);
 }
 
+
+
+const MD_FLAGS = {VIE:'vn',USA:'us',KOR:'kr',EGY:'eg',KAZ:'kz',INA:'id',NEP:'np',ARM:'am',MGL:'mn',PHI:'ph',CAN:'ca',IRI:'ir',IRN:'ir',CHN:'cn',CHN2:'cn',LAO:'la',ESP:'es',TPE:'tw',THA:'th',MAS:'my',SGP:'sg',JPN:'jp',GBR:'gb',FRA:'fr',GER:'de',NED:'nl',AUS:'au',NZL:'nz',IND:'in',PAK:'pk',UZB:'uz',TKM:'tm',KGZ:'kg',TJK:'tj',TUR:'tr',BRA:'br',MEX:'mx',ITA:'it',UKR:'ua',POL:'pl',BEL:'be',SWE:'se',NOR:'no',DEN:'dk',FIN:'fi',SUI:'ch',AUT:'at',GRE:'gr',POR:'pt',CZE:'cz',HUN:'hu',ISR:'il',UAE:'ae',KSA:'sa',QAT:'qa',JOR:'jo',IRQ:'iq',CAM:'kh',MYA:'mm',BAN:'bd',SRI:'lk',HKG:'hk',MAC:'mo',AFG:'af',RSA:'za',NGR:'ng',TUN:'tn',MAR:'ma',ARG:'ar',CHI:'cl',COL:'co',PER:'pe',CUB:'cu',PUR:'pr'};
+let mdVersion=0;
+function mdFlag(noc){const cc=MD_FLAGS[normalizeUpper(noc)];return cc?`<img class="md-flag" src="https://flagcdn.com/w160/${cc}.png" alt="${esc(noc)}" onerror="this.style.display='none'">`:'';}
+function mdDialog(title){let d=document.getElementById('medalDetail');if(!d){d=document.createElement('dialog');d.id='medalDetail';document.body.append(d);d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>++mdVersion);}d.innerHTML=`<div class="md-head"><h2>${esc(title)}</h2><button class="md-close" data-md-close aria-label="Close" title="Close">×</button></div><div id="mdContent"></div>`;d.querySelector('[data-md-close]').onclick=()=>d.close();if(!d.open)d.showModal();return d.querySelector('#mdContent');}
+function mdCards(){return prepareMedalStandingDivisions([...(RANKING_CARDS||[]),...(MEDAL_KYEORUGI_CARDS||[])]).filter(c=>MEDAL_STANDINGS_DIVISIONS.some(d=>d.key===c.key));}
+async function mdRoster(card){if(card.type==='Kyeorugi'){if(!card.roster_available)throw Error('Roster unavailable');return card.roster||[];}const r=await sigmaFetch('/api/athletes?key='+encodeURIComponent(card.key));if(!r.ok)throw Error('Roster unavailable');const data=await r.json();if(!Array.isArray(data))throw Error('Roster unavailable');return data;}
+// Medal recipients come from the finalized ranking, not all registered athletes.
+async function mdMedalPeople(card,key){
+    const medals=card.medals.filter(m=>normalizeUpper(m.noc)===key);
+    const gender=card.genderLabel||'';
+    const individual=normalizeUpper(card.divisionLabel)==='INDIVIDUAL' || (card.type==='Kyeorugi'&&!card.is_team);
+    let roster=[];
+    if(!individual){try{roster=(await mdRoster(card)).filter(p=>normalizeUpper(p.NOC)===key);}catch(e){console.warn('Medal roster:',e);}}
+    const result=[];
+    for(const m of medals){
+        const name=String(m.athlete_name||m.name||'').trim();
+        if(!name||name==='—'||name==='-')continue;
+        const names=name.split(/\s*(?:[;\n]|\s+\/\s+)\s*/).filter(Boolean);
+        if(individual){result.push({'Full name':name,Gender:gender,medal:m.medal});continue;}
+        const matches=roster.filter(p=>names.some(n=>normalizeUpper(n)===normalizeUpper(p['Full name']||p.Name)));
+        // Expand a Poomsae team only when an actual athlete name uniquely identifies its draw number.
+        const nos=[...new Set(matches.map(p=>String(p['No.']??'').trim()).filter(Boolean))];
+        const people=nos.length===1?roster.filter(p=>String(p['No.']??'').trim()===nos[0]):matches;
+        if(people.length){for(const p of people)result.push({...p,medal:m.medal});}
+        else if(normalizeUpper(name)!==key){for(const n of names)result.push({'Full name':n,Gender:gender,medal:m.medal,unverified:true});}
+    }
+    return result.filter((p,i,a)=>a.findIndex(q=>normalizeUpper(q['Full name']||q.Name)===normalizeUpper(p['Full name']||p.Name)&&q.medal===p.medal)===i);
+}
+function mdPeople(rows){return rows.length?rows.map((p,i)=>{const g=normalizeUpper(p.Gender);return `<div class="md-person"><span>${i+1}. ${esc(p['Full name']||p.Name||'—')} ${g==='MALE'||g==='M'?'(M)':g==='FEMALE'||g==='F'?'(F)':''}${p.unverified?' · Result name (roster not matched)':''}</span><button class="md-print" data-cert-index="${i}" ${p.unverified?'disabled title="Roster not verified"':'title="Print certificate preview"'}>🖨 Print</button></div>`;}).join(''):'<p>No athlete information available.</p>';}
+
+function mdMedalPill(m){const key=String(m||'').toLowerCase();return `<span class="md-medal-pill md-medal-${['gold','silver','bronze'].includes(key)?key:'other'}">${esc(key.charAt(0).toUpperCase()+key.slice(1))}</span>`;}
+let certGeneration=0;
+function certDownload(blob,name){const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
+// Self-contained single-page PDF with a JPEG image; no external JS dependency.
+function certPdf(canvas){
+    const bytes=Uint8Array.from(atob(canvas.toDataURL('image/jpeg',.97).split(',')[1]),c=>c.charCodeAt(0));
+    const wide=canvas.width>=canvas.height,pw=wide?841.89:595.28,ph=wide?595.28:841.89;
+    const scale=Math.min(pw/canvas.width,ph/canvas.height),iw=canvas.width*scale,ih=canvas.height*scale;
+    const enc=new TextEncoder(),parts=[],offsets=[0];let pos=0;
+    function add(v){const b=typeof v==='string'?enc.encode(v):v;parts.push(b);pos+=b.length;}
+    function obj(n,body){offsets[n]=pos;add(n+' 0 obj\n');add(body);add('\nendobj\n');}
+    add('%PDF-1.4\n');obj(1,'<< /Type /Catalog /Pages 2 0 R >>');obj(2,'<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+    obj(3,`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pw} ${ph}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>`);
+    offsets[4]=pos;add(`4 0 obj\n<< /Type /XObject /Subtype /Image /Width ${canvas.width} /Height ${canvas.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${bytes.length} >>\nstream\n`);add(bytes);add('\nendstream\nendobj\n');
+    const stream=`q\n${iw.toFixed(4)} 0 0 ${ih.toFixed(4)} ${((pw-iw)/2).toFixed(4)} ${((ph-ih)/2).toFixed(4)} cm\n/Im0 Do\nQ\n`;
+    obj(5,`<< /Length ${enc.encode(stream).length} >>\nstream\n${stream}endstream`);
+    const xref=pos;add('xref\n0 6\n0000000000 65535 f \n');for(let i=1;i<=5;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');add(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);return new Blob(parts,{type:'application/pdf'});
+}
+async function mdPrintCertificate(person,card,key,participation=false){
+    if(!person||person.unverified)return;
+    let d=document.getElementById('certDialog');if(!d){d=document.createElement('dialog');d.id='certDialog';document.body.append(d);d.addEventListener('close',()=>{if(!d.open){++certGeneration;d.replaceChildren();}});}
+    const gen=++certGeneration;
+    d.innerHTML=`<div class="cert-head"><div><h2>Certificate of ${participation?"Participation":"Achievement"}</h2><div class="cert-status" aria-live="polite">Loading certificate…</div></div><div class="cert-actions"><button data-png disabled title="Download PNG" aria-label="Download PNG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="2"/><path d="m3 17 6-5 4 4 4-6 4 5"/></svg></button><button data-pdf disabled title="Download PDF" aria-label="Download PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 2h10l4 4v16H5zM15 2v5h4"/><text x="12" y="16" text-anchor="middle" font-size="7" font-weight="bold" stroke="none" fill="currentColor">PDF</text></svg></button><button class="cert-close" data-close title="Close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></div><div class="cert-body" aria-live="polite"><div class="cert-loading"><div class="cert-spinner"></div>Preparing certificate…<br><small>Loading template and fonts</small></div></div>`;
+    d.querySelector('[data-close]').onclick=()=>d.close();if(!d.open)d.showModal();
+    const active=()=>d.open&&gen===certGeneration;
+    try{
+        const res=await sigmaFetch('/api/certificate-preview'+(participation?'?kind=participation':''),{cache:'no-store'});
+        const data=await res.json();if(!res.ok)throw Error(data.error||'Cannot load certificate');
+        const name=String(person['Full name']||person.Name||person.Fullname||'').trim();
+        if(!name)throw Error('Missing athlete name');
+        const candidates=(INFORMATION_ROWS||[]).filter(r=>normalizeUpper(r.NOC)===key&&normalizeUpper(r['Full name']||r.Name||r.Fullname)===normalizeUpper(name));
+        const units=[...new Set(candidates.map(r=>String(r.Country||'').trim()).filter(Boolean))];
+        const unit=String(person.Country|| (units.length===1?units[0]:'')).trim();
+        const samples={athlete:name,unit:'('+key+(unit?' - '+unit:'')+')',achievement:String(card.title||card.key||''),medal:participation?'Participant':String(person.medal||'').toUpperCase()+' MEDAL'};
+        const im=new Image();await new Promise((resolve,reject)=>{im.onload=resolve;im.onerror=()=>reject(Error('Cannot load image'));im.src=data.image;});
+        const canvas=document.createElement('canvas');canvas.width=im.naturalWidth;canvas.height=im.naturalHeight;
+        const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height;
+        ctx.fillStyle='white';ctx.fillRect(0,0,w,h);ctx.drawImage(im,0,0,w,h);
+        for(const k of Object.keys(samples)){
+            const f=data.fields[k];if(!f.visible)continue;
+            let text=samples[k];if(f.uppercase)text=text.toUpperCase();let sz=h*f.size/100;
+            const x=w*f.x/100,y=h*f.y/100,max=w*f.width/100;
+            const font=()=>`${f.italic?'italic ':''}${f.bold?'bold ':''}${sz}px "${f.font}"`;
+            await document.fonts.load(font(),text).catch(()=>{});ctx.font=font();
+            if(f.autofit&&ctx.measureText(text).width>max){sz*=max/ctx.measureText(text).width;ctx.font=font();}
+            ctx.textAlign=f.align;ctx.textBaseline='middle';ctx.fillStyle=f.color;ctx.fillText(text,x,y);
+        }
+        // Draft preview only: permanent watermark in rendered output.
+        if(data.published!==true){ctx.save();ctx.translate(w/2,h/2);ctx.rotate(-.35);ctx.globalAlpha=.27;ctx.font=`bold ${h*.11}px Arial`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#9b2030';ctx.fillText('SAMPLE / PREVIEW',0,0);ctx.restore();}
+
+        if(!active())return;
+        const output=new Image();output.alt=participation?'Certificate of Participation':'Certificate of Achievement';output.src=canvas.toDataURL('image/png');await output.decode();if(!active())return;
+        d.querySelector('.cert-body').replaceChildren(output);d.querySelector('.cert-status').textContent=data.published===true?name:'Draft • SAMPLE / PREVIEW · '+name;
+        const filename=((participation?'Participation - ':'Certificate - ')+name+' - '+String(person.medal||'')+' - '+String(card.title||card.key||'')+(data.published===true?'':' - SAMPLE')).replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').slice(0,180);
+        const png=d.querySelector('[data-png]'),pdf=d.querySelector('[data-pdf]');png.disabled=false;pdf.disabled=false;
+        png.onclick=()=>canvas.toBlob(b=>{if(b)certDownload(b,filename+'.png');else alert('Unable to create PNG.');},'image/png');
+        pdf.onclick=()=>{try{certDownload(certPdf(canvas),filename+'.pdf');}catch(e){alert('Unable to create PDF.');}};
+    }catch(err){if(active()){const body=d.querySelector('.cert-body');body.replaceChildren();const msg=document.createElement('div');msg.className='cert-error';msg.textContent=err.message||'Unable to load certificate.';body.append(msg);d.querySelector('.cert-status').textContent='Certificate unavailable';}}
+}
+
+function mdOpenNoc(key){const r=MEDAL_STANDINGS_ROWS.find(x=>x.noc_key===key);if(!r)return;const content=mdDialog('NOC Details – '+r.noc);const version=++mdVersion;const country=INFORMATION_ROWS.find(p=>normalizeUpper(p.NOC)===key)?.Country||'';const cards=mdCards().filter(c=>c.medals.some(m=>normalizeUpper(m.noc)===key));content.innerHTML=`<div class="md-grid md-card md-noc-summary"><div class="md-noc-rank"><b class="md-noc-label">Rank</b><div class="md-rank-number">${esc(String(r.ranking??"—"))}</div><div class="md-noc-medals"><span title="Gold">🥇 ${r.totalGold}</span><span title="Silver">🥈 ${r.totalSilver}</span><span title="Bronze">🥉 ${r.totalBronze}</span></div></div><div class="md-noc-identity">${mdFlag(r.noc)}<h2>${esc(r.noc)}</h2><div class="md-noc-country">${esc(country||"—")}</div></div><div class="md-noc-delegation"><b class="md-noc-label">Delegation</b><div class="md-delegation-total">Total: ${r.total}</div><div style="color:#aaff66">Coach: ${r.coaches}</div><div style="color:#65dfff">Male Ath: ${r.maleAthletes}</div><div style="color:#ff9dcc">Female Ath: ${r.femaleAthletes}</div><div>Official: ${r.otherOfficials}</div></div></div><h3>Medal Achievements</h3><div class="md-scroll">${cards.length?cards.map((c,i)=>`<details class="md-card" data-md-index="${i}"><summary><span>${esc(c.title)}</span><span class="md-medals">${c.medals.filter(m=>normalizeUpper(m.noc)===key).map(m=>mdMedalPill(m.medal)).join('')}</span></summary><div class="md-roster">Loading…</div></details>`).join(''):'<p>No medals yet.</p>'}</div>`;content.querySelectorAll('details').forEach(el=>el.addEventListener('toggle',async()=>{if(!el.open||el.dataset.loaded)return;el.dataset.loaded='1';const out=el.querySelector('.md-roster');try{const rows=await mdMedalPeople(cards[Number(el.dataset.mdIndex)],key);if(version===mdVersion){out.innerHTML=mdPeople(rows);out.querySelectorAll('[data-cert-index]').forEach(b=>b.onclick=()=>mdPrintCertificate(rows[Number(b.dataset.certIndex)],cards[Number(el.dataset.mdIndex)],key));}}catch(e){delete el.dataset.loaded;out.textContent='Unable to load athletes. Close and reopen this section to retry.';}}));}
+async function mdOpenDivision(key){const c=mdCards().find(x=>x.key===key);if(!c)return;const content=mdDialog('Division Details');const version=++mdVersion;const medals=['gold','silver','bronze','bronze'].map((m,i)=>c.medals.filter(x=>x.medal===m)[m==='bronze'?i-2:0]||{});const slots=[1,0,2,3];content.innerHTML=`<div class="md-card" style="text-align:center"><h3>${esc(c.title)}</h3><div id="mdCount">Athletes: Loading…</div></div><div class="md-podium">${slots.map(i=>{const m=medals[i];return `<div class="md-place">${mdFlag(m.noc)}<div>${esc(m.noc||'—')}</div><div class="md-step" style="--md-step-height:${[150,115,85,85][i]}px;height:var(--md-step-height);background:${['#e9b936','#a6b4c5','#b77949','#b77949'][i]}">${['🥇','🥈','🥉','🥉'][i]}</div></div>`;}).join('')}</div><h3>Medal List</h3><div class="md-scroll">${medals.map((m,i)=>`<div class="md-card md-person">${mdMedalPill(['gold','silver','bronze','bronze'][i])}<span>${esc(m.noc||'—')} · ${esc(m.name||'—')}</span></div>`).join('')}</div>`;try{const rows=await mdRoster(c);if(version===mdVersion)content.querySelector('#mdCount').textContent=(rows.length===0&&medals.some(m=>m.noc)?'Athletes: roster not matched':'Athletes: '+rows.length+(c.type==='Kyeorugi'?' (registered)':''));}catch(e){if(version===mdVersion)content.querySelector('#mdCount').textContent='Athletes: unavailable';}}
+function mdActivate(e){const el=e.target.closest('[data-md-noc],[data-md-division]');if(!el)return;if(e.type==='keydown'){if(!['Enter',' '].includes(e.key))return;e.preventDefault();}if(el.dataset.mdNoc!==undefined)mdOpenNoc(el.dataset.mdNoc);else mdOpenDivision(el.dataset.mdDivision);}
+document.addEventListener('click',mdActivate);document.addEventListener('keydown',mdActivate);
 
 function getCurrentMatchPrefix(){
     const meta = (FLAT || []).find(x => x.key === CURRENT_KEY);
@@ -8237,10 +8379,12 @@ def api_kyeorugi_ranking():
             divisions.setdefault(name, []).append(row)
         cards = []
         try:
+            info_rows = get_information_list_rows()
             country_by_noc = {str(r.get('NOC') or '').upper().strip(): str(r.get('Country') or '').strip()
-                              for r in get_information_list_rows() if r.get('NOC') and r.get('Country')}
+                              for r in info_rows if r.get('NOC') and r.get('Country')}
         except Exception:
             country_by_noc = {}
+            info_rows = None
         phases = {'final': 'Final', 'semi': 'Semi'}
         medals_template = [('gold','🥇 Gold'),('silver','🥈 Silver'),
                            ('bronze','🥉 Bronze'),('bronze','🥉 Bronze')]
@@ -8259,10 +8403,32 @@ def api_kyeorugi_ranking():
             if len(semis)!=2 or any(x is None for x in bronze):
                 medalists[2:] = [{},{}]
             is_team = bool(re.search(r'\bteam\b', division, re.I))
+            roster = []
+            target = _kyeorugi_event_meta(division)
+            if target and info_rows is not None:
+                seen = set()
+                for person in info_rows:
+                    position = str(person.get('Position') or 'Athlete').lower()
+                    if not any(x in position for x in ('athlete','player','competitor')):
+                        continue
+                    for event in _kyeorugi_events(person):
+                        gender = event['gender'] or str(person.get('Gender') or '')
+                        gender = {'m':'Male','f':'Female','male':'Male','female':'Female'}.get(gender.lower(),gender)
+                        if (event['division'],event['age'],event['weight'],gender) != (target['division'],target['age'],target['weight'],target['gender']):
+                            continue
+                        name = str(person.get('Full name') or '').strip()
+                        noc = str(person.get('NOC') or '').strip()
+                        identity = str(person.get('GAL/ID ATHLETE') or '') or (noc.upper(),name.casefold())
+                        if name and noc and identity not in seen:
+                            seen.add(identity)
+                            roster.append({'Full name':name,'NOC':noc,'Gender':person.get('Gender') or gender})
+                        break
             cards.append({'title':division, 'matches':len(rows), 'is_team':is_team,
+                          'roster':roster, 'roster_available':info_rows is not None and target is not None,
                           'completed':sum(bool(_kyeorugi_match_winner(r)) for r in rows),
                           'medals':[{'medal':medal, 'label':label,
                                      'noc':p.get('noc',''),
+                                     'athlete_name':p.get('name',''),
                                      'name':(country_by_noc.get(str(p.get('noc','')).upper().strip()) or p.get('noc',''))
                                             if is_team and p.get('noc') else p.get('name','')}
                                     for (medal,label),p in zip(medals_template,medalists)]})
@@ -9319,6 +9485,46 @@ def public_event_trailing_slash(event_slug):
     if not _find_public_event(event_slug):
         abort(404)
     return redirect('/' + event_slug, code=308)
+
+# Published templates are printable; draft preview is restricted to localhost.
+@app.get('/api/certificate-preview')
+def certificate_preview_api():
+    import base64
+    try:
+        row = load_active_sigma_event() or {}
+        if row.get('event_code') != _request_event_code():
+            return jsonify({'error':'Event not found.'}), 404
+        participation = request.args.get('kind') == 'participation'
+        cert = (row.get('setup') or {}).get('participation_certificate' if participation else 'certificate') or {}
+        published = cert.get('published') is True
+        if participation and request.args.get('status') == '1':
+            response = jsonify({'published': published and bool(cert.get('template'))})
+            response.headers['Cache-Control'] = 'no-store'
+            return response
+        if participation and not published:
+            return jsonify({'error':'Participation certificate not published yet.'}),403
+        if not published and (request.remote_addr not in ('127.0.0.1', '::1') or request.host not in ('127.0.0.1:5050', 'localhost:5050', '[::1]:5050')):
+            return jsonify({'error':'Certificate not published yet.'}),403
+        path = cert.get('template')
+        if not isinstance(path, str) or not path.startswith('event-'+str(row.get('id'))+'/') or not re.fullmatch(r'event-[0-9]+/[A-Za-z0-9_-]+\.png', path):
+            return jsonify({'error':'No certificate template saved for this event.'}), 404
+        fields = cert.get('fields')
+        if not isinstance(fields,dict) or not all(isinstance(fields.get(k),dict) for k in ('athlete','unit','achievement','medal')):
+            return jsonify({'error':'Certificate layout missing.'}), 409
+        url = _env_first('EVENT_ADMIN_SUPABASE_URL','POOMSAE_SUPABASE_URL','SUPABASE_URL')
+        key = _env_first('EVENT_ADMIN_SUPABASE_SERVICE_ROLE_KEY','SUPABASE_SECRET_KEY','KYEORUGI_SUPABASE_SERVICE_ROLE_KEY')
+        db = _new_client('CERTIFICATE',url,key)
+        if db is None:
+            return jsonify({'error':'Missing certificate storage credentials.'}),503
+        data = db.storage.from_('certificates').download(path)
+        if not data or len(data)>15*1024*1024:
+            return jsonify({'error':'Invalid certificate image.'}),409
+        response=jsonify({'published':published,'fields':fields,'image':'data:image/png;base64,'+base64.b64encode(data).decode('ascii')})
+        response.headers['Cache-Control']='no-store'
+        return response
+    except Exception as exc:
+        app.logger.warning('Certificate preview: %s',type(exc).__name__)
+        return jsonify({'error':'Cannot read certificate from Supabase. Check storage credentials.'}),503
 
 # Scope legacy APIs under the event URL. For any other event we reject calls,
 # because old Result/Information Lists/Kyeorugi Matchs still lack event_code.
